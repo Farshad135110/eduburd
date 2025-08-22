@@ -1,0 +1,188 @@
+body {
+    font-family:  sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fa;
+}
+.container {
+    
+    max-width: 2500px;
+    margin: 0 auto;
+    margin-top: 80px;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #041f3d;
+    font-size: 2.5rem;
+    margin-top: 100px;
+}
+
+table {
+    width: 1000px;
+    margin: 0 auto;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color:#009688;
+}
+
+thead th {
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 15px;
+    letter-spacing: 0.5px;
+}
+
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background-color: #f1f5ff;
+    transform: scale(1.01);
+}
+
+tbody td {
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.status-approved {
+    color: #4caf50;
+    font-weight: bold;
+}
+
+.status-rejected {
+    color: #f44336;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #ffa500;
+    font-weight: bold;
+}
+
+.action-btn {
+    display: inline-block;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.accept-btn {
+    background-color: #009688;
+    color: #fff;
+}
+
+.accept-btn:hover {
+    background-color: #009688;
+}
+
+.reject-btn {
+    background-color: #ff5722;
+    color: #fff;
+}
+
+.reject-btn:hover {
+    background-color: #d32f2f;
+}
+
+
+
+.styled-back-button {
+    background-color: #535455; /* Blue background */
+    color: white; /* White text */
+    border: none; /* Remove border */
+    padding: 10px 20px; /* Add padding */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 16px; /* Font size */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.styled-back-button:hover {
+    background-color: #535455;/* Darker blue on hover */
+}
+
+/* Parent Section */
+.dashboard {
+    flex-grow: 1;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.parent-section {
+    text-align: center;
+    
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    flex-grow: 1;
+    gap: 1rem;
+    margin-top: 120px;
+    padding-top: 60px; /* Padding for the fixed header */
+    margin: 50px;
+    padding-bottom: 10px;
+}
+
+
+/* Parent Section */
+.dashboard {
+    flex-grow: 1;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.parent-section {
+    text-align: center;
+    
+}
+
+.styled-back-button {
+    background-color: #535455; /* Blue background */
+    color: white; /* White text */
+    border: none; /* Remove border */
+    padding: 10px 20px; /* Add padding */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 16px; /* Font size */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.styled-back-button:hover {
+    background-color: #535455;/* Darker blue on hover */
+}

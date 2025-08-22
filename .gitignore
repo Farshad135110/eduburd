@@ -1,0 +1,36 @@
+# Environment variables
+.env
+*.env
+
+# Dependencies
+/vendor/
+/payment/vendor/
+/node_modules/
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+*.cache
+
+# Temporary files
+*.tmp
+*.temp
+
+# Compiled files
+*.class
+*.pyc
+*.pyo
+
+# Local configuration
+config.local.php
+*.local.php
+local_settings.php

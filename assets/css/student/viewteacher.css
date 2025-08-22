@@ -1,0 +1,77 @@
+/* General Styles */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content-wrapper {
+    padding-top: 60px;
+    margin: 50px;
+    padding-bottom: 10px;
+}
+
+.tutor-details {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.feedback-form-section, .feedback-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: linear-gradient(145deg, #f5f5f5, #e0e0e0);
+    border-radius: 10px;
+}
+
+.feedback-form-section h3, .feedback-section h3 {
+    margin-bottom: 20px;
+}
+
+.feedback {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px #ccc;
+}
+
+.request-btn {
+    background-color: #ff7300;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.message {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+textarea, input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    padding: 10px;
+    background-color: #eee;
+}

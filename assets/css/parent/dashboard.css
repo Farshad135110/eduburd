@@ -1,0 +1,171 @@
+/* Main Layout */
+.main-layout {
+    display: flex;
+    flex-grow: 1;
+    gap: 1rem;
+    margin-top: 120px;
+    padding-top: 60px; /* Padding for the fixed header */
+    margin: 50px;
+  
+    padding-bottom: 10px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #f5f5f5;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    margin-right: 50px;
+    
+    text-align: left;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar img {
+    display: block;
+    margin: 0 auto;
+    margin-top: 30px;
+    /* Add flexbox centering */
+    width: 50px; /* Ensure consistent size */
+    height: 50px;
+    object-fit: cover; /* Optional: Maintain aspect ratio */
+}
+.sidebar ul li {
+    margin-bottom: 20px;
+    text-align: left; /* Align text to the left */
+    padding-left: 10px;
+}
+
+/* Remove underline from sidebar links */
+.sidebar ul li a {
+    display: block;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+    text-decoration: none !important; /* Use !important to override any conflicting styles */
+    text-align: left; /* Align text to the left */
+    padding-left: 10px;
+    text-align: left !important; /* Force left alignment */
+    padding-left: 10px; /* Optional: Add padding for better spacing */
+
+}
+
+
+.sidebar ul li a:hover {
+    background-color: #e98b8b;
+    color: white;
+    text-decoration: none !important;
+}
+
+
+/* Main Content */
+.main-content {
+    flex-grow: 1;
+    padding: 1.0rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Announcement Section */
+.announcement-section,
+.faq-section {
+  
+    border-radius: 15px;
+    padding: 25px;
+   
+}
+
+.announcement-section h2,
+.faq-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #3a3f51;
+    
+}
+.center-text {
+    text-align: center; /* Center-align text horizontally */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0; /* Optional: Add spacing around the section */
+}
+.announcement {
+    background-color: #f9f9f9;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* FAQ Section */
+.faq-section {
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.faq-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #3a3f51;
+    text-align: center;
+}
+
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 15px 20px;
+    width: 100%; /* Ensure it spans the full width of the container */
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f1f1f1;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #444;
+    width: 100%; /* Make the question box span the full width */
+    text-align: left;
+    box-sizing: border-box; /* Include padding and border in the width calculation */
+}
+
+.faq-answer {
+    margin-top: 10px;
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    display: none;
+}
+
+.faq-question.active {
+    background-color: #3a3f51;
+    color: #fff;
+}
+
+.faq-question.active + .faq-answer {
+    display: block;
+}
